@@ -2,38 +2,88 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>College Tech Fest Registration</title>
+    <title>Annual Tech Fest 2026 - Event Registration</title>
 </head>
 <body>
-    <h1>Annual Tech Fest 2026</h1>
-    <p>Join us for a day of coding, robotics, and design competitions.</p>
+    <center>
+        <h1>Annual Tech Fest 2026</h1>
+        <p>
+            Welcome to our college's annual technical festival! Join us for a full day of
+            coding challenges, robotics showcases, and UI/UX design competitions.
+        </p>
+        <hr width="60%">
 
-    <form action="#" method="post">
-        <label for="name">Full Name:</label><br>
-        <input type="text" id="name" name="name" required><br><br>
+        <form action="#" method="post">
+            <table width="450" cellpadding="8" cellspacing="0">
+                <tr>
+                    <td>
+                        <fieldset>
+                            <legend><strong>Participant Details</strong></legend>
+                            <center>
+                                <p>
+                                    <label for="name"><strong>Full Name:</strong></label><br>
+                                    <input type="text" id="name" name="name" size="35" placeholder="Enter your full name" required>
+                                </p>
 
-        <label for="email">Email Address:</label><br>
-        <input type="email" id="email" name="email" required><br><br>
+                                <p>
+                                    <label for="email"><strong>Email Address:</strong></label><br>
+                                    <input type="email" id="email" name="email" size="35" placeholder="example@college.edu" required>
+                                </p>
 
-        <label for="phone">Phone Number:</label><br>
-        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit number" required><br><br>
+                                <p>
+                                    <label for="phone"><strong>Phone Number:</strong></label><br>
+                                    <input type="tel" id="phone" name="phone" size="35" pattern="[0-9]{10}" placeholder="10-digit mobile number" required>
+                                </p>
 
-        <label for="dob">Date of Birth:</label><br>
-        <input type="date" id="dob" name="dob" required><br><br>
+                                <p>
+                                    <label for="dob"><strong>Date of Birth:</strong></label><br>
+                                    <input type="date" id="dob" name="dob" required>
+                                </p>
+                            </center>
+                        </fieldset>
+                    </td>
+                </tr>
 
-        <label>Event Category:</label><br>
-        <input type="radio" id="coding" name="category" value="coding" required>
-        <label for="coding">Coding</label>
-        <input type="radio" id="robotics" name="category" value="robotics">
-        <label for="robotics">Robotics</label>
-        <input type="radio" id="design" name="category" value="design">
-        <label for="design">UI/UX Design</label><br><br>
+                <tr>
+                    <td>
+                        <fieldset>
+                            <legend><strong>Event Selection</strong></legend>
+                            <center>
+                                <p>Choose your competition category:</p>
+                                <input type="radio" id="coding" name="category" value="coding" required>
+                                <label for="coding">Coding</label>
+                                &nbsp;&nbsp;
+                                <input type="radio" id="robotics" name="category" value="robotics">
+                                <label for="robotics">Robotics</label>
+                                &nbsp;&nbsp;
+                                <input type="radio" id="design" name="category" value="design">
+                                <label for="design">UI/UX Design</label>
+                            </center>
+                        </fieldset>
+                    </td>
+                </tr>
 
-        <input type="checkbox" id="terms" name="terms" required>
-        <label for="terms">I accept the event terms and conditions.</label><br><br>
+                <tr>
+                    <td>
+                        <fieldset>
+                            <legend><strong>Confirmation</strong></legend>
+                            <center>
+                                <p>
+                                    <input type="checkbox" id="terms" name="terms" required>
+                                    <label for="terms">I accept the event terms and conditions.</label>
+                                </p>
 
-        <button type="submit">Submit</button>
-        <button type="reset">Reset</button>
-    </form>
+                                <p>
+                                    <button type="submit">Submit Registration</button>
+                                    &nbsp;&nbsp;
+                                    <button type="reset">Reset Form</button>
+                                </p>
+                            </center>
+                        </fieldset>
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </center>
 </body>
 </html>
